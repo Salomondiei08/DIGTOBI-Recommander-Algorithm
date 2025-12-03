@@ -1,0 +1,35 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+.env
+.python-version
+
+# OS files
+.DS_Store
+.vscode
+# Data and artifacts
+data/
+artifacts/
+results/
+dashboard/node_modules/
+dashboard/.next/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs and plots
+*.log
+*.png
+*.pdf
+
+# Build/test
+.pytest_cache/
+coverage/
+dist/
+build/
